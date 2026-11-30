@@ -28,6 +28,8 @@ C:\Users\admin\Desktop\steamCMD\
    * Creates `C:\Users\admin\Desktop\steamCMD` if it does not exist.
    * Downloads and extracts `steamcmd.exe` from Valve's CDN (`://steamstatic.com`) if missing, then runs a one-time self-update (`+quit`).
    * Creates `C:\Users\admin\Desktop\steamCMD\Arma_Reforger` if it does not exist.
+  
+   * Important note: first time running the .bat will crash due to no config file if you didn't already place it in the server root folder.
 
 2. **Smart Update & Conditional File Verification**
    * Reads the current installed `buildid` from `steamapps\appmanifest_1874900.acf`.
