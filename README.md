@@ -1,4 +1,4 @@
-# Arma Reforger Dedicated Server Watchdog (`start_server.bat`)
+# Arma Reforger Dedicated Server Watchdog (`arma_starter.bat`)
 
 An automated Windows batch script that bootstraps SteamCMD, installs and updates the Arma Reforger Dedicated Server (`App ID: 1874900`), manages daily scheduled restarts, and provides automatic crash recovery.
 
