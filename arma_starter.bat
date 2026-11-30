@@ -19,7 +19,7 @@ if not exist "%STEAMCMD_DIR%" mkdir "%STEAMCMD_DIR%"
 
 if not exist "%STEAMCMD_PATH%" (
     echo [%date% %time%] Downloading SteamCMD...
-    powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $u = 'https://' + '://steamstatic.com'; Invoke-WebRequest -Uri $u -OutFile ($env:STEAMCMD_DIR + '\steamcmd.zip'); Expand-Archive -Path ($env:STEAMCMD_DIR + '\steamcmd.zip') -DestinationPath $env:STEAMCMD_DIR -Force; Remove-Item ($env:STEAMCMD_DIR + '\steamcmd.zip') -Force"
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $u = 'https://client-update.steamstatic.com/installer/steamcmd.zip'; Invoke-WebRequest -Uri $u -OutFile ($env:STEAMCMD_DIR + '\steamcmd.zip'); Expand-Archive -Path ($env:STEAMCMD_DIR + '\steamcmd.zip') -DestinationPath $env:STEAMCMD_DIR -Force; Remove-Item ($env:STEAMCMD_DIR + '\steamcmd.zip') -Force"
     start /wait "" "%STEAMCMD_PATH%" +quit
 )
 
